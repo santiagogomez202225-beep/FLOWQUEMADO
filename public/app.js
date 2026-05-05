@@ -1,28 +1,26 @@
-const { version } = require("react");
+const VERSION = '1.2.0';
 
-const VERSION = '1,2,0';
-
-function saludar (nombre){
-    return 'hola ${nombre}, bienvenido a martinez';
+function saludar(nombre) {
+    return `hola ${nombre}, bienvenido a quemado`;
 }
 
-function healtchek(){
-    return{
+function healthCheck() {
+    return {
         status: 'ok',
         version: VERSION,
         timestamp: new Date().toISOString(),
-        mesaje: 'sistemas mar701nez funcionando correctamente'
+        mensaje: 'sistema quemado funcionando correctamente'
     };
 }
 
-function verificarSistema(){
-const resultado = healtchek();
-const statusDiv = document.getElementById('status');
-statusDiv.textContent = '${resultado.message} | ${resultado.timestamp}';
-statusDiv.style.color = '#009b4c'
+function verificarSistema() {
+    const resultado = healthCheck();
+    const statusDiv = document.getElementById('status');
+    statusDiv.textContent = `${resultado.mensaje} | ${resultado.timestamp}`;
+    statusDiv.style.color = '#009b4c';
 }
 
 document.addEventListener('DOMContentLoaded', () => {
     document.getElementById('version').textContent = `v${VERSION}`;
     verificarSistema();
-})
+});
