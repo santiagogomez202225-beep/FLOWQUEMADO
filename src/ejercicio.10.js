@@ -1,4 +1,3 @@
-// 🔥 LÓGICA
 export function generateFibonacci(terms) {
     if (isNaN(terms) || terms < 1) return [];
 
@@ -13,7 +12,6 @@ export function generateFibonacci(terms) {
     return result;
 }
 
-// 🌐 DOM
 export function procesarTerminos() {
     let terminos = parseInt(document.getElementById("terminosInput").value);
 

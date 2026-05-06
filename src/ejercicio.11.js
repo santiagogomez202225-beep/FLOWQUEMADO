@@ -1,4 +1,3 @@
-// 🔥 LÓGICA
 export function sumArrayElements(arr) {
     let suma = 0;
     for (let i = 0; i < arr.length; i++) {
@@ -7,7 +6,6 @@ export function sumArrayElements(arr) {
     return suma;
 }
 
-// 🌐 DOM
 export function procesarVector() {
     let texto = document.getElementById("vectorInput").value;
 

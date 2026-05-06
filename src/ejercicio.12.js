@@ -1,4 +1,3 @@
-// 🔥 LÓGICA
 export function findMaxValue(array) {
     if (array.length === 0) return null;
 
@@ -13,7 +12,6 @@ export function findMaxValue(array) {
     return max;
 }
 
-// 🌐 DOM
 export function mostrarMaximo() {
     let texto = document.getElementById("arrayInput").value;
 

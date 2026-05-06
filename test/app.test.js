@@ -1,6 +1,11 @@
+import { calculatePower } from "../src/ejercicio.9.js";
 import { generateFibonacci } from "../src/ejercicio.10.js";
 import { sumArrayElements } from "../src/ejercicio.11.js";
 import { findMaxValue } from "../src/ejercicio.12.js";
+
+test("Potencia correcta", () => {
+    expect(calculatePower(2,3)).toBe(8);
+});
 
 test("Fibonacci correcto", () => {
     expect(generateFibonacci(5)).toEqual([0,1,1,2,3]);
