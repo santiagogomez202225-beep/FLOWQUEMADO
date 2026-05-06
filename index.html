@@ -2,23 +2,50 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aplicación Quemado</title>
+    <title>Quemado App</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Bienvenido a Quemado</h1>
-        <span>cargando...</span>
-    </header>
-    
-    <main>
-        <div class="car">
-            <h2>programando con git</h2>
-            <div class="status" id="status">verificando despliegue</div>
-        </div>
-        <button onclick="verificarSistema()">Verificar Sistema</button>
-    </main>
 
-    <script src="public/app.js"></script>
+<div class="app">
+    <h1>🔥 QUEMADO APP 🔥</h1>
+
+    <!-- SELECTOR -->
+    <select id="selectorEjercicio">
+        <option value="10">Ejercicio 10 - Fibonacci</option>
+        <option value="11">Ejercicio 11 - Suma</option>
+        <option value="12">Ejercicio 12 - Máximo</option>
+    </select>
+
+    <!-- INPUT EJERCICIO 10 -->
+    <div id="input10">
+        <h2>Fibonacci</h2>
+        <input id="terminosInput" type="number" placeholder="Cantidad de términos">
+    </div>
+
+    <!-- INPUT EJERCICIO 11 -->
+    <div id="input11" style="display:none;">
+        <h2>Suma de vector</h2>
+        <input id="vectorInput" type="text" placeholder="Ej: 1,2,3,4">
+    </div>
+
+    <!-- INPUT EJERCICIO 12 -->
+    <div id="input12" style="display:none;">
+        <h2>Valor máximo</h2>
+        <input id="arrayInput" type="text" placeholder="Ej: 5,8,2,10">
+    </div>
+
+    <!-- BOTONES -->
+    <button onclick="calcular()">Calcular</button>
+    <button onclick="test()">Ejecutar Tests</button>
+    <button onclick="testIndividual()">Test por ejercicio</button>
+
+    <!-- RESULTADOS -->
+    <ul id="resultado" style="text-align:left;"></ul>
+</div>
+
+<!-- SCRIPT -->
+<script type="module" src="./public/app.js"></script>
+
 </body>
 </html>

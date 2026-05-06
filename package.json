@@ -1,10 +1,11 @@
 {
- "name": "flowMartinez",
- "version": "1.0.0",
- "type": "module",
- "description": "primera aplicacion juanMartinezFlow",
- "scripts": {
- "start": "node src/app.js",
- "test": "node test/app.test.js"
-}
+  "name": "quemado-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
 }
